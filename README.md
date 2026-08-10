@@ -49,6 +49,35 @@ This repository accompanies the following write-ups:
 - [*Wazuh + N8N Integration Almost Beat Me — But Giving Up Wasn’t an Option*](https://medium.com/system-weakness/wazuh-n8n-integration-almost-beat-me-but-giving-up-wasnt-an-option-1af20f4340a0)
 
 ---
+## About the Author
+
+
+Hi, I'm **Manish Rawat**, a Security Analyst passionate about Detection Engineering, Threat Intelligence, and Security Automation.
+
+I enjoy building practical tools that help defenders automate repetitive workflows, improve detection coverage, and accelerate incident response.
+
+**I'm currently open to opportunities** in Detection Engineering, Threat Intelligence, Security Operations (SOC), and Security Automation. If you'd like to collaborate or discuss potential roles, I'd be happy to connect.
+ 
+## Repo contents
+
+```
+/architecture
+/attack-simulation
+/automation
+/detections
+/lessons-learned
+/validation   
+README.md
+Demo.md
+```
+
+
+### Connect
+- **LinkedIn:** [linkedin.com/in/manishrawat21](https://linkedin.com/in/manishrawat21)
+- **GitHub:** [github.com/manishrawat21](https://github.com/manishrawat21)
+- **Medium:** [medium.com/@manishrawat21](https://medium.com/@manishrawat21)
+- **Email:** [rawatmanish21@outlook.com](mailto:rawatmanish21@outlook.com)
+
 
 ## Disclaimer
 
