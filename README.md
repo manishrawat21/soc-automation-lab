@@ -4,7 +4,7 @@ This repository documents the design, detection logic, automation workflows, and
 
 The project focuses on **how alerts move from detection to investigation and notification**, and what breaks along the way.
 
-This is not a production-ready deployment. It is a **learning and reference lab**.
+
 
 ---
 
